@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Design Portfolio — a clean, responsive personal portfolio website for a student.">
+  <title>Student Portfolio — your-username</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#home">TP<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark / light mode">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span id="themeLabel">Dark</span>
+        </button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>your-username<br><span class="accent">Student &amp; Designer</span></h1>
+          <p class="lede">I design clean, friendly interfaces and build small, useful things for the web. Currently studying at Asia Pacific University (APU), Malaysia.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-secondary" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero-meta">
+            <li><strong>Based in</strong> Kuala Lumpur, Malaysia</li>
+            <li><strong>Focus</strong> UI design · Front-end · Branding</li>
+            <li><strong>Status</strong> Open to internships</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Abstract portrait">
+              <circle cx="60" cy="42" r="22" fill="#fff" opacity="0.9"/>
+              <path d="M18 118c4-26 22-38 42-38s38 12 42 38z" fill="#fff" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="hero-card hero-card-1">
+            <span class="card-label">Design</span>
+            <strong>120+ screens</strong>
+          </div>
+          <div class="hero-card hero-card-2">
+            <span class="card-label">Code</span>
+            <strong>15 projects</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p class="section-intro">I'm a student designer who likes turning messy ideas into simple, usable products. I care about typography, spacing, and the small details that make a site feel calm to use.</p>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>What I do</h3>
+            <p>Web layouts, landing pages, posters and brand marks — mostly with HTML, CSS and a little JavaScript.</p>
+          </div>
+          <div class="about-card">
+            <h3>How I work</h3>
+            <p>Sketch first, then a quick prototype, then test it with real people and tidy up what confuses them.</p>
+          </div>
+          <div class="about-card">
+            <h3>What I'm learning</h3>
+            <p>Responsive design, accessibility, and how to make sites fast without giving up on good looks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-intro">Tools and technologies I use most often.</p>
+        <div class="skills-grid">
+          <article class="skill">
+            <div class="skill-head"><h3>HTML &amp; CSS</h3><span>90%</span></div>
+            <div class="bar"><span style="width: 90%"></span></div>
+            <p>Semantic markup, Flexbox, Grid, responsive layouts.</p>
+          </article>
+          <article class="skill">
+            <div class="skill-head"><h3>JavaScript</h3><span>75%</span></div>
+            <div class="bar"><span style="width: 75%"></span></div>
+            <p>DOM, forms, small interactions, fetch and local storage.</p>
+          </article>
+          <article class="skill">
+            <div class="skill-head"><h3>UI / UX Design</h3><span>85%</span></div>
+            <div class="bar"><span style="width: 85%"></span></div>
+            <p>Figma, wireframes, design systems, user testing.</p>
+          </article>
+          <article class="skill">
+            <div class="skill-head"><h3>Python</h3><span>65%</span></div>
+            <div class="bar"><span style="width: 65%"></span></div>
+            <p>Scripts, data handling, small automation tools.</p>
+          </article>
+          <article class="skill">
+            <div class="skill-head"><h3>Git &amp; GitHub</h3><span>70%</span></div>
+            <div class="bar"><span style="width: 70%"></span></div>
+            <p>Branches, pull requests, README-driven projects.</p>
+          </article>
+          <article class="skill">
+            <div class="skill-head"><h3>Branding</h3><span>80%</span></div>
+            <div class="bar"><span style="width: 80%"></span></div>
+            <p>Logos, colour, typography, simple brand guides.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-intro">Three sample projects. Each one is a small, finished thing — not just a screenshot.</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-thumb project-thumb-1" aria-hidden="true">
+              <svg viewBox="0 0 80 80"><rect x="12" y="14" width="56" height="40" rx="6" fill="#fff" opacity="0.9"/><rect x="20" y="24" width="40" height="6" rx="3" fill="#4f46e5"/><rect x="20" y="36" width="28" height="6" rx="3" fill="#94a3b8"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Web Design · 2026</p>
+              <h3>Campus Events Page</h3>
+              <p>A one-page site for student events at APU — dates, sign-up, and a clean schedule that works on phones.</p>
+              <ul class="project-stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <a class="project-link" href="#contact">Ask about it →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb project-thumb-2" aria-hidden="true">
+              <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="26" fill="none" stroke="#fff" stroke-width="6" opacity="0.9"/><path d="M40 22v18l14 8" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Tool · 2025</p>
+              <h3>Study Timer</h3>
+              <p>A focus timer with 25-minute sessions, short breaks, and a simple daily streak counter. No account needed.</p>
+              <ul class="project-stack"><li>JavaScript</li><li>Local Storage</li></ul>
+              <a class="project-link" href="#contact">Ask about it →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb project-thumb-3" aria-hidden="true">
+              <svg viewBox="0 0 80 80"><path d="M16 58 L36 24 L52 44 L62 30 L68 58 Z" fill="#fff" opacity="0.9"/><circle cx="58" cy="20" r="6" fill="#fff" opacity="0.9"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Branding · 2025</p>
+              <h3>Student Club Identity</h3>
+              <p>Logo, colours and posters for a student design club — one system that works on screen and in print.</p>
+              <ul class="project-stack"><li>Figma</li><li>Branding</li><li>Print</li></ul>
+              <a class="project-link" href="#contact">Ask about it →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-date">2024 — Present</p>
+            <h3>Asia Pacific University (APU), Malaysia</h3>
+            <p>Undergraduate study. Coursework in design, programming and web technologies.</p>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">2024</p>
+            <h3>Design &amp; Front-end Foundations</h3>
+            <p>HTML, CSS, JavaScript, Figma and version control with Git and GitHub.</p>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">2023</p>
+            <h3>Secondary School</h3>
+            <p>First design work: posters, school event graphics and a class website.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p class="section-intro">Want to work together, or just say hello? Send a message — this form shows a success message right here, with no backend.</p>
+          <ul class="contact-list">
+            <li><strong>Email</strong> <a href="mailto:you@example.com">you@example.com</a></li>
+            <li><strong>GitHub</strong> <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+            <li><strong>Location</strong> Kuala Lumpur, Malaysia</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Hi, I'd like to talk about…" required></textarea>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-success" id="formSuccess" role="status" hidden>Thanks! Your message was received (saved locally in this demo — no email was sent).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> your-username — Student Design Portfolio. Built with plain HTML, CSS and JavaScript.</p>
+      <p><a href="#home">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
